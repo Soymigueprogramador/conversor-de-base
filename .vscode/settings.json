@@ -1,0 +1,42 @@
+{
+    "cSpell.words": [
+        "apdisk",
+        "avisa",
+        "Binario",
+        "binarios",
+        "boinario",
+        "bunarios",
+        "calculo",
+        "condicion",
+        "cumple",
+        "Decima",
+        "donotpresent",
+        "dylib",
+        "ehthumbs",
+        "encryptable",
+        "esktop",
+        "fseventsd",
+        "Funcion",
+        "funciones",
+        "globales",
+        "Guarda",
+        "Ingresa",
+        "ingresar",
+        "ionide",
+        "Llamado",
+        "menor",
+        "msix",
+        "mundo",
+        "numeros",
+        "permite",
+        "permiten",
+        "positivos",
+        "smod",
+        "stackdump",
+        "timemachine",
+        "Verifica"
+    ],
+    "files.associations": {
+        "iostream": "cpp"
+    }
+}
